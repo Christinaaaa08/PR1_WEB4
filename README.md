@@ -57,6 +57,8 @@ Content-Type: application/json
 ### 4. DELETE 
 DELETE [https://dummyjson.com/products/1](https://dummyjson.com/products/1) HTTP/1.1
 
+```
+
 ## Аналіз структури в DevTools
 
 У веббраузері було відкрито адресу `https://dummyjson.com/products` з активною панеллю інструментів розробника **DevTools** (вкладка **Network**). У списку мережевої активності зафіксовано запит `products` та знято детальні параметри.
