@@ -1,0 +1,27 @@
+### 1. GET
+GET https://dummyjson.com/products/1
+###
+
+### 2. POST
+POST https://dummyjson.com/products/add
+Content-Type: application/json
+
+{
+  "title": "Acer Nitro V15",
+  "price": 1000
+}
+###
+
+### 3. PUT
+PUT https://dummyjson.com/products/1
+Content-Type: application/json
+
+{
+  "title": "Acer Nitro V12",
+  "price": 1000
+}
+###
+
+### 4. DELETE
+DELETE https://dummyjson.com/products/1
+###
